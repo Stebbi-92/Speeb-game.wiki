@@ -57,4 +57,5 @@ Open your pack (**I**) and choose **Make**. Inside a base, the chests of that ba
 | 2 Fine Fittings | 8 Scrap Iron, 2 Salt Crystal | Learned during the main story |
 | 1 Raft | 16 Deadwood, 4 Cloth |  |
 | 1 Sloop | 30 Deadwood, 6 Heartwood, 10 Cloth, 6 Scrap Iron | Learned during the main story |
+| 1 Longboat | 50 Deadwood, 12 Heartwood, 14 Cloth, 10 Scrap Iron, 2 Salt Crystal | Learned during the main story |
 | 1 Beacon Oil | 2 Lamp Oil, 10 Salt, 4 Ash-bloom | Learned during the main story |
