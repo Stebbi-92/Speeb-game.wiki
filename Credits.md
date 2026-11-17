@@ -30,6 +30,7 @@ Some files in the Fantasy Ambient pack carry an "ES_" prefix (Epidemic Sound). T
 | [Fantasy Town Kit](https://kenney.nl/assets/fantasy-town-kit) | Kenney | CC0 |
 | [Building Kit](https://kenney.nl/assets/building-kit) | Kenney | CC0 |
 | [Furniture Kit](https://kenney.nl/assets/furniture-kit) | Kenney | CC0 |
+| [Survival Kit](https://kenney.nl/assets/survival-kit) (camp chest, workbench, anvil, bedroll, tent, barrel, fire pit) | Kenney | CC0 |
 
 Kenney's packs are at [kenney.nl](https://kenney.nl). CC0 asks for nothing, but credit is given gladly.
 
@@ -38,6 +39,7 @@ Kenney's packs are at [kenney.nl](https://kenney.nl). CC0 asks for nothing, but 
 | Asset | By | Licence | Used for |
 |---|---|---|---|
 | [Burned Ground 01](https://polyhaven.com/a/burned_ground_01), [Aerial Sand](https://polyhaven.com/a/aerial_sand), [Mud Cracked Dry 03](https://polyhaven.com/a/mud_cracked_dry_03), [Forest Floor](https://polyhaven.com/a/forest_floor), [Dark Rock](https://polyhaven.com/a/dark_rock), [Brown Mud Leaves 01](https://polyhaven.com/a/brown_mud_leaves_01), [Aerial Rocks 02](https://polyhaven.com/a/aerial_rocks_02), [Rocky Terrain 02](https://polyhaven.com/a/rocky_terrain_02) | Poly Haven | CC0 | The ground of each land (`assets/textures/ground`) |
+| [Gravelly Sand](https://polyhaven.com/a/gravelly_sand), [Rock Pitted Mossy](https://polyhaven.com/a/rock_pitted_mossy), [Coast Land Rocks 01](https://polyhaven.com/a/coast_land_rocks_01), [Dry Ground Rocks](https://polyhaven.com/a/dry_ground_rocks), [Marble Cliff 01](https://polyhaven.com/a/marble_cliff_01) | Poly Haven | CC0 | The ground of Hrafnsey and Kalaja (`assets/textures/ground/isles`) |
 | [Dead Quiver Trunk](https://polyhaven.com/a/dead_quiver_trunk), [Dead Quiver Branch 01](https://polyhaven.com/a/dead_quiver_branch_01), [Dead Tree Trunk 02](https://polyhaven.com/a/dead_tree_trunk_02), [Namaqualand Boulder 03](https://polyhaven.com/a/namaqualand_boulder_03), [Rock 07](https://polyhaven.com/a/rock_07), [Moon Rock 02](https://polyhaven.com/a/moon_rock_02) | Poly Haven | CC0 | Dead trees, logs and stones (`assets/models/nature`) |
 | [Bolt Action Rifle](https://polyhaven.com/a/bolt_action_rifle_7_62), [Service Pistol](https://polyhaven.com/a/service_pistol), [Stick Grenade](https://polyhaven.com/a/stick_grenade), [Hatchet](https://polyhaven.com/a/hatchet), [Machete](https://polyhaven.com/a/machete), [Sledgehammer 01](https://polyhaven.com/a/sledgehammer_01), [Ornate Medieval Dagger](https://polyhaven.com/a/ornate_medieval_dagger), [Wooden Handle Saber](https://polyhaven.com/a/wooden_handle_saber), [Wooden Axe](https://polyhaven.com/a/wooden_axe) | Poly Haven | CC0 | The sniper rifle, pistol, frag grenade and the blades and hafts (`assets/models/arms`) |
 | [Particle Pack](https://kenney.nl/assets/particle-pack) | Kenney | CC0 | Smoke (`assets/textures/particles`) |
@@ -50,9 +52,13 @@ These are used under [Creative Commons Attribution 4.0](http://creativecommons.o
 |---|---|---|
 | ["HK 416 Assault Rifle - Low Poly"](https://skfb.ly/oDNsQ) | Derek Flanagan | The machine gun |
 | ["low-poly M60 Machine Gun"](https://skfb.ly/pCNKK) | D_U | The belt gun |
+| ["9mm Pistol"](https://skfb.ly/owxRE) | TORI106 | The auto pistol |
 | ["Free weapon accessories"](https://skfb.ly/pCR77) | Rotten Design | Sights, scopes, suppressors, muzzles, grips and rails |
 | ["Free Ammo Set Ver.2 ULTRA"](https://skfb.ly/pIyTC) | Rotten Design | Rounds, spent cases and shotgun shells |
 | ["Box Cat"](https://skfb.ly/o9JHT) | mellting | The Box Cat |
+| ["Spiderthing take 3"](https://skfb.ly/oJrNB) | Rasmus | The Ash Weaver |
+| ["monster spider"](https://skfb.ly/oZSFq) | aziz | The Harrow |
+| ["Horror Monster"](https://skfb.ly/oCoKK) | GerardoA400 | The Gaunt |
 | ["Minigun animated"](https://skfb.ly/o8Qqo) | DJMaesen | The minigun |
 | ["RPG"](https://skfb.ly/osVyW) | Shivansh Singh | The rocket launcher |
 | ["Flamethrower Low Poly"](https://skfb.ly/orCTI) | Shaz | The flamethrower |
@@ -69,6 +75,10 @@ These are used under [Creative Commons Attribution 4.0](http://creativecommons.o
 |---|---|---|
 | [Marcellus](https://fonts.google.com/specimen/Marcellus) | Astigmatic | SIL Open Font Licence 1.1 |
 | [Source Serif 4](https://fonts.google.com/specimen/Source+Serif+4) | Adobe | SIL Open Font Licence 1.1 |
+
+## Made for the game
+
+- `flame_loop.wav` (the flamethrower's roar) is generated noise, made for Brelm. No outside source.
 
 ## Engine
 

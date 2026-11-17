@@ -67,7 +67,7 @@ Everything that can be carried in the Ashen Waste. Worth is in salt, the coin of
 | Item | Stack | Worth | Notes |
 |---|---|---|---|
 | **Shotgun Shells** | 120 | 1 | Paper and brass, packed with shot. For the pump shotgun. |
-| **Pistol Rounds** | 150 | 1 | Short brass rounds. For the pistol and the revolver. |
+| **Pistol Rounds** | 150 | 1 | Short brass rounds. For the pistol, the auto pistol and the revolver. |
 | **Rifle Rounds** | 300 | 1 | For the machine gun, belt gun, sniper rifle and minigun. |
 | **Lamp Fuel** | 400 | 1 | Thinned oil and tar. For the flamethrower. |
 | **Rocket** | 10 | 12 | A finned warhead. For the rocket launcher. |
@@ -78,6 +78,7 @@ Everything that can be carried in the Ashen Waste. Worth is in salt, the coin of
 |---|---|---|---|
 | **Pick** | 1 | 25 | Stone and salt come away twice as fast. |
 | **Hatchet** | 1 | 20 | Deadwood comes away twice as fast. |
+| **Ash-Radio** | 1 | 40 | Carried, it picks up the waste's broadcasts: who is in trouble out there, and what the night will bring. |
 | **Pry Bar** | 1 | 30 | Opens what was sealed: iron chests and vault doors. |
 
 ## Trinkets

@@ -51,6 +51,7 @@ Open your pack (**I**) and choose **Make**. Inside a base, the chests of that ba
 | 1 Pick | 4 Deadwood, 4 Scrap Iron |  |
 | 1 Hatchet | 3 Deadwood, 3 Scrap Iron |  |
 | 1 Pry Bar | 8 Scrap Iron |  |
+| 1 Ash-Radio | 6 Scrap Iron, 1 Fine Fittings, 1 Lamp Oil |  |
 | 1 Rare Fittings | 3 Fine Fittings, 4 Scrap Iron, 1 Clockwork | Learned during the main story |
 | 3 Rocket | 4 Scrap Iron, 2 Obsidian, 1 Lamp Oil | Learned during the main story |
 | 1 Storied Fittings | 2 Rare Fittings, 6 Red Iron, 2 Clockwork | Learned during the main story |

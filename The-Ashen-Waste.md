@@ -4,11 +4,20 @@ An open world, about four kilometres across, made fresh from a seed. Each world 
 
 ## World settings
 
-Each world has its own settings, chosen next to **Begin** and changed by the host from the pause menu: difficulty, enemy skill, enemy numbers, resources, hunger and tiredness, air support, unlimited ammunition, and whether you drop your pack when you fall.
+Each world has its own settings, chosen next to **Begin** and changed by the host from the pause menu: difficulty, enemy skill, enemy numbers, resources, hunger and tiredness, air support, unlimited ammunition, night pace, and whether you drop your pack when you fall.
+
+**Night pace** sets how hard the nights press. Steady brings smaller waves with longer breaks and fewer named nights. Chaos brings bigger, quicker waves, and most nights are named.
+
+**Vows** are sworn only when a world begins, and kept for its whole life. Each makes the road harder and pays for it:
+- **Vow of Glass:** you take half again as much harm, but every weapon learns twice as fast.
+- **Vow of the Hunted:** every night from the third is a named night, and their dawn gifts are doubled.
+- **Vow of the Tithe:** traders pay half for what you sell, but each lit beacon gives twice the gift.
 
 ## Days and nights
 
 A day passes in about forty minutes. By day the waste is quiet. At night the creatures rise, and each night is a little worse than the last. Light keeps them off: no creature rises within 40 paces of a burning campfire, or 15 of a torch, or inside a settlement's walls.
+
+When you fall, you wake knowing a little more: the nearest lair or ruin you had not found is marked on your map.
 
 Sleep through the night by resting at a fire or a bedroll. In company, everyone must agree to sleep.
 
@@ -40,7 +49,9 @@ People live in the settlements. They trade, they talk, and they give work. Work 
 
 ## The beacons
 
-Nine beacons stand dead across the waste. Kindling them is the main story, and each one lit pushes the night back a little. Beacon oil is made at a workbench once you have learned how.
+Nine beacons stand dead across the waste. Kindling them is the main story, and each one lit pushes the night back a little. Beacon oil is made at a workbench once you have learned how. While you work through the beacons, the quest line shows the next small step: get lamp oil, pick ash-bloom, make the oil, or carry it to the nearest dark beacon.
+
+Each beacon lit gives a gift, lets you choose one boon out of three, and shows where the next dark beacon is. Dead beacons send up red smoke you can see from far off.
 
 ## Riding cats
 
@@ -53,3 +64,19 @@ When your health runs out you fall, unconscious, with a timer. A friend can rais
 ## Experience
 
 Everything you do earns experience. Each level gives a point to spend on [[Skills]].
+
+## Beacon credit
+
+A lit beacon burns for the whole world, but its boon is personal. Those within 250 paces when it catches get the full gift and choose a boon. Those elsewhere get half the gift and no boon; they can walk to the lit beacon later and **keep a vigil** there to take its boon and credit for themselves. When a beacon is kindled you also see the next dark beacon and, past it, the smoke of that land's great one, both marked on your map.
+
+## Ember runs (two or more)
+
+In company, anyone can take an **ember** from the foot of a lit beacon and carry it to a dark one. No beacon oil is needed and the vigil is half as long. The carrier cannot shoot and walks slower, and creatures keep coming for the ember, so the others must escort them. If the carrier falls, the ember goes out.
+
+## The ash-radio
+
+Make an **ash-radio** at a workbench (or buy one from a smith) and carry it. Every few minutes it picks up a call for help somewhere near you: a caravan, a cache, a fallen star. An hour before dusk it tells you what kind of night is coming.
+
+## Playtest log
+
+Each sitting in the waste writes a short log on your own computer, in the game's user folder under `playtest/`. It notes each goal reached (a beacon lit, a ruin found, a quest step done, a night lived through), the time since the last goal, and when you fell. Nothing is sent anywhere. Share a log when you report how a session felt.
