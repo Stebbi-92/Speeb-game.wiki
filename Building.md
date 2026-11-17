@@ -4,6 +4,8 @@ _This page is made from the game's own data by `tools/wiki.gd`. Edit the game, n
 
 Press **B** to build. Scroll to choose a piece, left click to place it, **R** to turn it, right click to take a built piece down (you get most of it back). A campfire makes a base: chests within it are used when you make or build there.
 
+While building, the pack key (**I**) opens the pieces to pick from. Rain and snow stop under a roof, and a sealed base keeps a storm's haze out.
+
 ## Camp
 
 | Piece | Cost | Strength | Notes |
@@ -15,8 +17,8 @@ Press **B** to build. Scroll to choose a piece, left click to place it, **R** to
 | **Canvas Tent** | 6 Cloth, 4 Deadwood | 180 | Rest here. You wake here if you fall. Easy to carry the makings of. |
 | **Storage Chest** | 8 Deadwood | 250 | Sixteen places to keep things. |
 | **Barrel** | 5 Deadwood, 1 Scrap Iron | 200 | Sixteen places to keep things, like a chest. |
-| **Workbench** | 6 Deadwood, 4 Scrap Iron | 300 | Make guns, parts, ammunition and tools. |
 | **Anvil** | 8 Scrap Iron, 4 Stone | 500 | Work here as at a workbench. Hard to break. |
+| **Workbench** | 6 Deadwood, 4 Scrap Iron | 300 | Make guns, parts, ammunition and tools. |
 | **Planter Box** | 4 Deadwood, 2 Stone, 2 Bone | 150 | Plant seeds here. Come back in a day. |
 | **Waystone** | 12 Stone, 6 Scrap Iron, 2 Lamp Oil | 600 | Name it. Two waystones of one name lead to each other. |
 | **Oil Lamp** | 2 Scrap Iron, 1 Lamp Oil | 150 | A tall light. |
@@ -39,7 +41,7 @@ Press **B** to build. Scroll to choose a piece, left click to place it, **R** to
 
 | Piece | Cost | Strength | Notes |
 |---|---|---|---|
-| **Bed** | 6 Deadwood, 4 Cloth | 160 | Sleep here. You wake here if you fall. Snugger than a bedroll. |
+| **Bed** | 6 Deadwood, 4 Cloth | 160 | Sleep here. You wake here if you fall. Snugger than a bedroll. A bed can belong to one player: lie down in it to claim it, give it away or free it. |
 | **Table** | 5 Deadwood | 140 | A home is more than walls. Makes a place snug. |
 | **Chair** | 3 Deadwood | 100 | To sit and be still. Makes a place snug. |
 | **Shelf** | 8 Deadwood, 1 Scrap Iron | 200 | Sixteen places to keep things, like a chest. |
