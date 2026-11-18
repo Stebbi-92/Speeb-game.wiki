@@ -41,6 +41,7 @@ Kenney's packs are at [kenney.nl](https://kenney.nl). CC0 asks for nothing, but 
 | [Burned Ground 01](https://polyhaven.com/a/burned_ground_01), [Aerial Sand](https://polyhaven.com/a/aerial_sand), [Mud Cracked Dry 03](https://polyhaven.com/a/mud_cracked_dry_03), [Forest Floor](https://polyhaven.com/a/forest_floor), [Dark Rock](https://polyhaven.com/a/dark_rock), [Brown Mud Leaves 01](https://polyhaven.com/a/brown_mud_leaves_01), [Aerial Rocks 02](https://polyhaven.com/a/aerial_rocks_02), [Rocky Terrain 02](https://polyhaven.com/a/rocky_terrain_02) | Poly Haven | CC0 | The ground of each land (`assets/textures/ground`) |
 | [Gravelly Sand](https://polyhaven.com/a/gravelly_sand), [Rock Pitted Mossy](https://polyhaven.com/a/rock_pitted_mossy), [Coast Land Rocks 01](https://polyhaven.com/a/coast_land_rocks_01), [Dry Ground Rocks](https://polyhaven.com/a/dry_ground_rocks), [Marble Cliff 01](https://polyhaven.com/a/marble_cliff_01) | Poly Haven | CC0 | The ground of Hrafnsey and Kalaja (`assets/textures/ground/isles`) |
 | [Dead Quiver Trunk](https://polyhaven.com/a/dead_quiver_trunk), [Dead Quiver Branch 01](https://polyhaven.com/a/dead_quiver_branch_01), [Dead Tree Trunk 02](https://polyhaven.com/a/dead_tree_trunk_02), [Namaqualand Boulder 03](https://polyhaven.com/a/namaqualand_boulder_03), [Rock 07](https://polyhaven.com/a/rock_07), [Moon Rock 02](https://polyhaven.com/a/moon_rock_02) | Poly Haven | CC0 | Dead trees, logs and stones (`assets/models/nature`) |
+| [Barrel 03](https://polyhaven.com/a/barrel_03), [Barrel Stove](https://polyhaven.com/a/barrel_stove), [Can Rusted](https://polyhaven.com/a/can_rusted), [Cement Bag](https://polyhaven.com/a/cement_bag), [Dry Branches Medium 01](https://polyhaven.com/a/dry_branches_medium_01), [Metal Jerrycan](https://polyhaven.com/a/metal_jerrycan), [Namaqualand Boulder 02](https://polyhaven.com/a/namaqualand_boulder_02), [Namaqualand Boulder 05](https://polyhaven.com/a/namaqualand_boulder_05), [Old Military Crate](https://polyhaven.com/a/old_military_crate), [Old Tyre](https://polyhaven.com/a/old_tyre), [Root Cluster 01](https://polyhaven.com/a/root_cluster_01), [Rusted Wheel Rim 02](https://polyhaven.com/a/rusted_wheel_rim_02), [Tree Stump 01](https://polyhaven.com/a/tree_stump_01), [Wicker Basket 01](https://polyhaven.com/a/wicker_basket_01), [Wooden Bucket 01](https://polyhaven.com/a/wooden_bucket_01), [Wooden Crate 02](https://polyhaven.com/a/wooden_crate_02), [Wooden Lantern 01](https://polyhaven.com/a/wooden_lantern_01) | Poly Haven | CC0 | Barrels, crates, sacks, cans, tyres, stumps, roots and boulders left about the waste and its towns (`assets/models/nature`) |
 | [Bolt Action Rifle](https://polyhaven.com/a/bolt_action_rifle_7_62), [Service Pistol](https://polyhaven.com/a/service_pistol), [Stick Grenade](https://polyhaven.com/a/stick_grenade), [Hatchet](https://polyhaven.com/a/hatchet), [Machete](https://polyhaven.com/a/machete), [Sledgehammer 01](https://polyhaven.com/a/sledgehammer_01), [Ornate Medieval Dagger](https://polyhaven.com/a/ornate_medieval_dagger), [Wooden Handle Saber](https://polyhaven.com/a/wooden_handle_saber), [Wooden Axe](https://polyhaven.com/a/wooden_axe) | Poly Haven | CC0 | The sniper rifle, pistol, frag grenade and the blades and hafts (`assets/models/arms`) |
 | [Particle Pack](https://kenney.nl/assets/particle-pack) | Kenney | CC0 | Smoke (`assets/textures/particles`), muzzle flashes (`assets/textures/fx`) |
 
@@ -58,6 +59,38 @@ These are used under [Creative Commons Attribution 4.0](http://creativecommons.o
 | ["Box Cat"](https://skfb.ly/o9JHT) | mellting | The Box Cat |
 | ["Spiderthing take 3"](https://skfb.ly/oJrNB) | Rasmus | The Ash Weaver |
 | ["monster spider"](https://skfb.ly/oZSFq) | aziz | The Harrow |
+| ["Sphynx Cat – Rigged & Animated (10 Anims)"](https://skfb.ly/pOMpF) | [Animal Animator](https://animalanimator.com) ([the sphynx cat reference](https://animalanimator.com/the-ultimate-sphinx-cat-reference-for-animal-animators/)) | The riding cat (`assets/models/mounts`), made big enough to ride, with a Speeb's head |
+| ["black panther"](https://skfb.ly/oREyv) | kenchoo | The lesser forms' bodies (`assets/models/foes/panther`), tinted to each form, with its head |
+| ["Low Poly Apache Gunship"](https://skfb.ly/6uKJq) | Duane's Mind | The Gunship (`assets/models/air`) |
+| ["Low poly A-10 Warthog"](https://skfb.ly/oWQFH) | SIpriv | The Gun Run (`assets/models/air`) |
+| ["Lowpoly F16 Block 70"](https://skfb.ly/pwopy) | SIpriv | The Airstrike (`assets/models/air`) |
+| ["Mountain Trees"](https://skfb.ly/oJqEZ) | Jagobo | Living trees in the woods and on the isles (`assets/models/trees`) |
+| ["Conifer (medium-Poly)"](https://skfb.ly/oTUSZ) | Sereib | Living trees |
+| ["Scots Pine Trees Set"](https://skfb.ly/6sApt) | Maksim Batyrev | Living trees |
+| ["Coniferous Forest Assets Pack"](https://skfb.ly/pBtIF) | Dari | Living and dead trees |
+| ["Infernal Magma Hound - Free Lava Creature Asset"](https://skfb.ly/pHqyD) | Yury Misiyuk | The Cinder Matron (`assets/models/foes/magma_hound`) |
+| ["Dune Sandworm RIGGED + ANIMATED"](https://skfb.ly/oSS7t) | sixonetwo | The Sand Choir (`assets/models/foes/sandworm`) |
+| ["Drugdör The Golem Animated"](https://skfb.ly/6RvzE) | Phons | The Basalt Idol (`assets/models/foes/golem`) |
+| ["Criatura"](https://skfb.ly/6XvPB) | Mardukblake | The Long Watcher (`assets/models/foes/criatura`) |
+| ["Black widow (Animated, downloadable)"](https://skfb.ly/pwQCG) | Andrey | The Tar Mother (`assets/models/foes/widow`) |
+| ["Zombie"](https://skfb.ly/6zG9q) | DJMaesen | The Hollowed, the Drowned and the Hollow Colossus (`assets/models/foes/folk`) |
+| ["Black Knight Walking"](https://skfb.ly/oXUQo) | HreshkoIvan | The Gravewarden and the Ashen Knight |
+| ["Lich"](https://skfb.ly/oxPOn) | Spinnee | The Pale Deacon |
+| ["Cloth Ghost"](https://skfb.ly/oqHPz) | ANDRE | The Lost Vigil and the Ember Wisp |
+| ["Lowpoly Human Skeleton (Rigged)"](https://skfb.ly/pDSUy) | Void | The Salt-Bones |
+| ["Low Poly Soldier -Free"](https://skfb.ly/6ZKu7) | manoeldarochadeoliveira | The Unlit |
+| ["Rabbit Rigged"](https://skfb.ly/6V6FS) | FourthGreen | The Ash Hare (`assets/models/beasts`) |
+| ["Goat"](https://skfb.ly/6YXHz) | sambasivarao | The Dune Goat |
+| ["Wild Boar"](https://skfb.ly/6nyQK) | jbnotjeebe | The Ash Tusker |
+| ["Wooden Raft - Low Poly"](https://skfb.ly/oE6YK) | Le Moustick | The raft (`assets/models/boats`) |
+| ["Bat animated character"](https://skfb.ly/6WS9E) | GoldGryphon | The wings of the drifting lesser forms (`assets/models/foes/bat`) |
+| ["Prowler Dragon Variant Rig"](https://skfb.ly/o8IRS) | DM-913 | Kulshedra, the she-dragon (`assets/models/foes/drake`) |
+| ["Abandoned Barn"](https://skfb.ly/oJFBW) | Arsen Ismailov | Barns standing alone in the waste (`assets/models/buildings`) |
+| ["Russian Izba - Low-Poly 3D Game Asset"](https://skfb.ly/pQt9Y) | SergeyLubivui | Farmhouses outside the towns' walls |
+| ["Belarusian village"](https://skfb.ly/oRrpD) | Liminal Bifrost | Farmhouses and barns outside the towns' walls |
+| ["Asset medieval log building"](https://skfb.ly/onOB7) | KIFIR | Log houses outside the towns' walls |
+| ["Western Bar - Mobile Game-Ready"](https://skfb.ly/6VCwp) | Ali haghshenas | A roadhouse outside the dune towns |
+| ["Western House - Mobile Game ready"](https://skfb.ly/6R7QG) | Ali haghshenas | Frame houses outside the dune and salt towns |
 | ["Horror Monster"](https://skfb.ly/oCoKK) | GerardoA400 | The Gaunt |
 | ["Minigun animated"](https://skfb.ly/o8Qqo) | DJMaesen | The minigun |
 | ["RPG"](https://skfb.ly/osVyW) | Shivansh Singh | The rocket launcher |

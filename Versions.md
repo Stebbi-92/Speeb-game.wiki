@@ -2,6 +2,32 @@
 
 Brelm is in alpha. Each version is on the [Releases page](https://github.com/Stebbi-92/Speeb-game/releases).
 
+## 0.14.0 (walk together)
+
+- **Walking together:** players who keep together fall into squads of two to four, and learn from each other's kills. Loot from great ones and road events falls as a satchel for each player. Late joiners come with kit to match the beacons lit. What now names a friend to ask for what only their trade makes. See [Playing Together](Playing-Together).
+- **Boats** have stations: helm, sail, lookout, gun and oars.
+- **Vaults:** the keeper's gate is wound up at two winches. The way into a vault's first room is no longer shut.
+- **Two fronts:** with five or more players, kindling a beacon brings a raid on your nearest camp.
+- **Combat:** poise and broken footing, a perfect guard, gunmen's rounds you can see and dodge, heavy foes that sweep, lunge and grab, mixed packs, champions in the far lands, and ammunition from the fallen. Foes no longer grow with your guns; a worked-up gun is felt. Nights come in rounds with breaks between. See [Combat](Combat).
+- **Ammunition** is priced by what it does, and drops grow with the land's danger.
+- **Gathering** lands with a swing, a sound for what is struck, and the take rising off the node.
+- **Towns** are always safe, and draw faster. Farmsteads and lone barns stand in the waste; each town is laid out its own way.
+- Also everything from the 0.13.3 build that was never released: new bodies for the dead, the Unlit, the great ones, beasts and mounts, real leavings about the waste, and clear weather flecks.
+
+## 0.13.1 to 0.13.2 (playtest fixes)
+
+- **Joining a fellowship:** the loading screen and bar stay up while the host's world comes over and is raised, so the game no longer hangs.
+- **Loading:** pictures of the waste behind the loading screen.
+- **T** uses the best healing you carry.
+- **Great ones** have bodies of their own, each with its Speeb's head.
+- **Trees:** living pines and firs in clumps through the forest and on the isles.
+- **Lesser forms** have real cat bodies that stand, walk and stalk.
+- **Riding cats** are great sphynx cats now, with a Speeb's head, that walk, trot and gallop.
+- **Great ones** fight in set patterns you can learn, and change them when angered.
+- **Box cats** can be seen again; their packs are rarer and smaller in the first nights.
+- **Clear view:** snow, ash, rain and drifting motes vanish near your eye; the drifting lights are only in the marsh now.
+- **Fixes:** the pack's tabs answer clicks after a revelation, rugs no longer stop you mid-floor, built doors fill their doorway, town roofs sit the right way, mounts look forward, the auto pistol's magazine is solid, the sniper's iron sights no longer clip the bolt, and a red dot no longer shows through walls on another's gun.
+
 ## 0.13.0 (feel)
 
 - **The map** is black until you have been there, sea and isles too. Lit beacons show the land about 500 m around them.
