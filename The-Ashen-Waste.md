@@ -4,6 +4,10 @@ An open world, about four kilometres across, made fresh from a seed. Each world 
 
 The world is laid out as you move: the ground near you is in full detail, the far ground in less (this makes towns much smoother). While a world loads, a bar shows how far it has got, with changing hints.
 
+## What the world shows you, and when
+
+A new world starts simple. Each system shows up, with a short card, the first time the world needs it: **fear** at the first night, **hardships** and their wards at the first hard land, **trades** at the first town, **road safety** when a town first pleads for safer roads, and **seasons** from day five. The world keeps what it has shown, so anyone who joins later sees all of it.
+
 ## World settings
 
 Each world has its own settings, chosen next to **Begin** and changed by the host from the pause menu: difficulty, enemy skill, enemy numbers, resources, hunger and tiredness, air support, unlimited ammunition, night pace, and whether you drop your pack when you fall.
@@ -103,7 +107,7 @@ Each beacon lit gives a gift, lets you choose one boon out of three, and shows w
 
 ## Riding cats
 
-Great stray cats roam near the towns by day. They shy away from running feet, so walk up softly. Feed one meat three times and it is yours. Press Interact to ride it; hold Hasten to run it until it is out of breath. Hold Interact on it to name it and give it barding (hide, bone or iron), which turns aside part of the harm it takes. Your cat walks faster than you can run. Harm while riding is shared with your cat; hurt too much, it throws you and must rest (or feed it meat). It waits where you leave it, and comes when you whistle (N).
+Great stray cats roam near the towns by day. They shy away from running feet, so walk up softly. Feed one meat three times and it is yours. Press Interact to ride it; hold Sprint to run it until it is out of breath. Hold Interact on it to name it and give it barding (hide, bone or iron), which turns aside part of the harm it takes. Your cat walks faster than you can run. Harm while riding is shared with your cat; hurt too much, it throws you and must rest (or feed it meat). It waits where you leave it, and comes when you whistle (N).
 
 ## Falling
 
