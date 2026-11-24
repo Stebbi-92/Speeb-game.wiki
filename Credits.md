@@ -7,7 +7,17 @@ Everything else the game uses is free to use (CC0, or CC-BY with credit below), 
 
 | Pack | By | Licence | Used for |
 |---|---|---|---|
-| [The Free Firearm Sound Library](https://opengameart.org/content/the-free-firearm-sound-library) | its recording team, via OpenGameArt | CC0 | Gunshots, close and far (`tools/cut_gunshots.py`) |
+| [The Free Firearm Sound Library](https://opengameart.org/content/the-free-firearm-sound-library) | its recording team, via OpenGameArt | CC0 | Gunshots, close and far, the SMG (Swedish K), Auto Pistol (Bersa) and Autoshotgun (Charles Daly) included (`tools/cut_gunshots.py`) |
+| [40 CC0 water / splash / slime SFX](https://opengameart.org/content/40-cc0-water-splash-slime-sfx) | via OpenGameArt | CC0 | Splashes (`tools/cut_sounds3.py`) |
+| [Hollywood-style pistol silencer sound effect](https://opengameart.org/content/hollywood-style-pistol-silencer-sound-effect) | via OpenGameArt | see page | The suppressed shot |
+| [windy ambient noise](https://opengameart.org/content/windy-ambient-noise) | via OpenGameArt | see page | The wind |
+| [Helicopter Sounds](https://opengameart.org/content/helicopter-sounds) | via OpenGameArt | see page | The gunship's rotor |
+| [Fireball](https://opengameart.org/content/fireball-1) | Julien Matthey, via OpenGameArt | see page | The rocket's launch |
+| [Fire Crackling](https://opengameart.org/content/fire-crackling) | via OpenGameArt | see page | The flamethrower's roar |
+| [Dynamite sound effect](https://opengameart.org/content/dynamite-sound-effect) | via OpenGameArt | see page | Blasts: rockets, grenades, mines |
+| [Jet airplane take off with strong ground whoosh](https://opengameart.org/content/jet-airplane-take-off-with-strong-ground-whoosh) | via OpenGameArt | see page | The airstrike's jets passing |
+| [Gun reload sounds](https://opengameart.org/content/gun-reload-sounds) | via OpenGameArt | see page | Magazines out and in, the shotgun's rack |
+| [Shotgun Reload Sound effects](https://opengameart.org/content/shotgun-reload-sound-effects) | via OpenGameArt | see page | The shotgun's rack |
 | [Fantasy Ambient Sound Effects Pack](https://kmontesdev.itch.io/fantasy-ambient-sound-effects-pack-cc0) | kmontesdev | CC0 | Blade swings and hits, parries, impacts, bodies falling, great-one roars, creature voices (bites, roars, growls, shrieks, burrowing), whooshes, the shotgun's pump, footsteps, town, night and cave sounds, the sea, rain and storms (`tools/cut_sounds.py`, `tools/cut_sounds2.py`) |
 | [RPG Audio](https://kenney.nl/assets/rpg-audio) | Kenney | CC0 | Foley, turning pages, cloth, footsteps, the shotgun's shells |
 | [Impact Sounds](https://kenney.nl/assets/impact-sounds) | Kenney | CC0 | Footsteps in grass and on the salt crust, thuds and blows, shells landing |
@@ -83,11 +93,19 @@ These are used under [Creative Commons Attribution 4.0](http://creativecommons.o
 | ["Skelet_warrior"](https://skfb.ly/oxZI6) | EvgeshQa | The Salt-Bones |
 | ["Low Poly Soldier -Free"](https://skfb.ly/6ZKu7) | manoeldarochadeoliveira | The Unlit |
 | ["Rabbit Rigged"](https://skfb.ly/6V6FS) | FourthGreen | The Ash Hare (`assets/models/beasts`) |
-| ["Goat"](https://skfb.ly/6YXHz) | sambasivarao | The Dune Goat |
+| ["Goat"](https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59) | GerardoA400 | The Dune Goat |
 | ["Wild Boar - Male"](https://skfb.ly/p9UvE) | Dakta.Grower.Nzl | The Ash Tusker (its coat is drawn in the game) |
 | ["Wooden Raft - Low Poly"](https://skfb.ly/oE6YK) | Le Moustick | The raft (`assets/models/boats`) |
 | ["Bat animated character"](https://skfb.ly/6WS9E) | GoldGryphon | The wings of the drifting lesser forms (`assets/models/foes/bat`) |
-| ["Prowler Dragon Variant Rig"](https://skfb.ly/o8IRS) | DM-913 | Kulshedra, the she-dragon (`assets/models/foes/drake`) |
+| ["Cursed Undead Soldier Rig"](https://sketchfab.com/3d-models/cursed-undead-soldier-rig-b2e39de76b834d978adee5716aec814d) | DM-913 | The Draugr (`assets/models/foes/draugr`) |
+| ["Nerd Survivor"](https://sketchfab.com/3d-models/nerd-survivor-8820dc9256a84aed8598eef5b67afad9) | HighPolyDensity | The Draugr's walk, run and guard (its animations only, baked onto the Draugr's bones: `assets/models/foes/draugr/draugr_moves.res`) |
+| ["European Dragon"](https://sketchfab.com/3d-models/european-dragon-82f393a2e6c048ad80c171ce3b3a7b87) | Nonexistent 101 | Kulshedra, the she-dragon (`assets/models/foes/kulshedra`) |
+| ["Horse"](https://sketchfab.com/3d-models/horse-a6f860e43e364619bccb174a1ac7d0c9) | henrysteve973 | The Nykur, unsaddled and grey (`assets/models/foes/nykur`) |
+| ["Emerald Leviathan - Stylized Animated Model"](https://sketchfab.com/3d-models/emerald-leviathan-stylized-animated-model-1edc6281744846eca9924ce3dd2d19b5) | Meleagors | The Grey Wyrm, Weed Eel, Lamp-Eater and Bell-Wound, coloured to each (`assets/models/foes/leviathan`) |
+| ["The Human Deer"](https://sketchfab.com/3d-models/the-human-deer-7644694337404bb18eb68e6b637740a1) | ceeleste | The Unseen (`assets/models/foes/unseen`) |
+| ["Living Flesh Blob - Free Organic Horror Asset"](https://sketchfab.com/3d-models/living-flesh-blob-free-organic-horror-asset-6357bbc094d54cf5ba150ef2951b3750) | Yury Misiyuk | The Ember Sack (`assets/models/foes/sack`) |
+| ["Gargoyle (8.5K Tris)"](https://sketchfab.com/3d-models/gargoyle-85k-tris-6ee63765c42642928c61510dac7b3df4) | adamvfc | Stone watchers at broken towers and shrines |
+| ["City Ruins Environment"](https://sketchfab.com/3d-models/city-ruins-environment-0d32be87779243749417ec783fb3ef60) | falk lochmann | Rubble heaps beside the broken towers (`assets/models/ruins`) |
 | ["Abandoned Barn"](https://skfb.ly/oJFBW) | Arsen Ismailov | Barns standing alone in the waste (`assets/models/buildings`) |
 | ["Russian Izba - Low-Poly 3D Game Asset"](https://skfb.ly/pQt9Y) | SergeyLubivui | Farmhouses outside the towns' walls |
 | ["Belarusian village"](https://skfb.ly/oRrpD) | Liminal Bifrost | Farmhouses and barns outside the towns' walls |
@@ -121,8 +139,7 @@ These are used under [Creative Commons Attribution 4.0](http://creativecommons.o
 
 ## Made for the game
 
-- `flame_loop.wav` (the flamethrower's roar) is generated noise, made for Brelm. No outside source.
-- Still made in code (`tools/make_audio*.py`), for want of a fitting recording in the packs: the wind, the rocket and its blast, the suppressed shot, steam hiss, the strange sounds of relics, lanterns, the choir and the unseen, and a few small clicks.
+- Still made in code (`tools/make_audio*.py`), for want of a fitting recording in the packs: steam hiss, the gun run's cannon, the strange sounds of relics, lanterns, the choir and the unseen, and a few small clicks.
 - The beacon bell (`assets/audio/bell.ogg`) is a recorded bell strike from Kenney's Impact Sounds (CC0), deepened and given a hall tail by `tools/make_bell.py`.
 - The beacon's swell (`assets/music/swell.ogg`) is made in code (`tools/make_music.py`). The fight loop of the trials (`assets/audio/combat.ogg`) and the prologue's music (`assets/audio/prologue.mp3`) were also made for Brelm, not taken from a pack.
 
