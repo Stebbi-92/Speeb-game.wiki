@@ -32,7 +32,7 @@ Who comes changes as the beacons are lit:
 | 3 to 5 | The Unlit War Band: gunmen, blades, marksmen, firebrands | two Unlit Breakers |
 | 6 or more | The Iron Host: Pale Deacons, Tar-Drowned, blades, the Hollowed | an Ashen Knight and a Hollow Colossus |
 
-The day before a season turns, you are told what it brings.
+The day before a season turns, you are told what it brings, and which town keeps the new season's festival: Naming Day, the Long Day games, Lantern Night or the Hearth Feast (see [Places](Places#festivals)).
 
 ## Trophy powers
 
@@ -44,3 +44,4 @@ Build a Trophy Shrine at your camp. Lay a great one's trophy on it once; from th
 - **The Watcher's Eye** (Watcher's Eye): Your blows and shots strike a fifth harder.
 - **Gilded Skin** (Idol's Gilt): Every blow you take is a fifth lighter.
 - **Tar Lungs** (Tar Pearl): You swim without tiring, and the sea cannot drown you.
+- **Stillness** (the Keeper's Lamp, from the Voice Below at the ninth vigil): At night, every blow you take is a sixth lighter.
