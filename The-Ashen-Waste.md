@@ -83,7 +83,7 @@ Two small bars at the bottom left. Eat to keep **Food** up and rest to keep **Re
 
 The lands grow harder the further you go: Ash first, then the Dunes and Forest, then the Salt and Marsh, and the Basalt last. Foes there have more health and hit harder. Each land has its own hazard, and a ward made at a workbench against it: a Dust Veil for the dunes' heat, a Spore Mask for the forest, Salt Goggles for the glare, Tar Boots for the marsh, an Ember Cloak for the basalt. Each also yields its own material (red iron, heartwood, salt crystal, tar, obsidian), which the better gun parts need.
 
-Each land also has one station of **the Round**, the Order's old pilgrims' road: a rare place with a guard or a small rite, and a find that, carried, keeps out that land's hardship as its ward does (the Ash Plains' teaches you more from each new place). The ruins nearest a station point the way to it. Hob the Round-Walker, a pedlar, walks from one station to the next and has three tales to tell from the third fire on (see [[Places]] and [[Tales]]).
+Each land also has one station of **the Round**, the Order's old pilgrims' road: a rare place with a guard or a small rite, and a find that, carried, keeps out that land's hardship as its ward does (the Ash Plains' teaches you more from each new place). The ruins nearest a station point the way to it. Hob the Round-Walker, a pedlar, walks from one station to the next and has three tales to tell, the first from the third fire and the rest once the sea is open (see [[Places]] and [[Tales]]).
 
 ## Waysides
 
@@ -127,7 +127,13 @@ Nine beacons stand dead across the waste. Kindling them is the main story, and e
 
 Each beacon lit gives a gift, lets you choose one boon out of three, and shows where the next dark beacon is. Dead beacons send up red smoke you can see from far off.
 
-**The day-books.** After the fourth fire, Ione the gravekeeper at Mourner's Rest asks why the beacons went out. The dead remember the Order's three keeps on the edges of the hard lands (the Salt Flats, the Tar Marsh and the Basalt Heights), where the keepers wrote in a day-book every night, and the night each fire was put out, and who carried the sand. She marks the keeps on your map. Search each keep's chest for its day-book and hand them to her, one at a time; in a fellowship anyone may carry one in. When all three are in, she tells you what the books say: the fires were put out by hand, and the hands came from Gallowmere. Saves from before this step that were already past Ione keep their place on the road.
+**The day-books.** After the fourth fire, Ione the gravekeeper at Mourner's Rest asks why the beacons went out. The dead remember the Order's three keeps on the edges of the hard lands (the Salt Flats, the Tar Marsh and the Basalt Heights), where the keepers wrote in a day-book every night, and the night each fire was put out, and who carried the sand. She marks the keeps on your map. None of the books lies waiting; each keep gives up its own a different way:
+
+- **The Salt Keep.** Its last keeper, Brother Aske, never left the cellar. Come near and he gets up, a plated champion with three of the cellar's dead. The chest stays crusted shut until he is put down (only gone at dawn, he rises again next time).
+- **The Marsh Keep.** Its keeper hid her book from the tar and told only the dead where. Ask Ione, and she gives you the dead keeper's riddle with three answers; a wrong one may be tried again. Answered, the book is in the keep's chest.
+- **The Basalt Keep.** The keepers wrote only by their night fire. By day the chest holds no book. Stand at the keep after dark and the fire catches; the dark comes up the hill a few at a time. Put down eight near it in one night (the count starts again at dawn) and the book lies on the chest.
+
+Hand the books to her one at a time; in a fellowship anyone may carry one in. A book already taken from its chest in an older save is not asked again. When all three are in, she tells you what the books say: the fires were put out by hand, and the hands came from Gallowmere. Saves from before this step that were already past Ione keep their place on the road.
 
 ### Vigils
 
@@ -137,9 +143,9 @@ Each beacon's waves come from the land it stands in, at that land's danger. The 
 
 ### The ninth vigil
 
-When the Beacon of Stillness takes, Gallowmere comes to the lip as Corvin promised: he and three of his people stand behind the bowl with lamps and rifles and shoot down whatever runs at the flame. Soon after, the ground breaks past the bowl, and the thing that swallowed the ninth beacon comes up out of the Mouth: **the Voice Below**, a great black worm with the lamps of the ninth beacon's keepers still lit and circling it. The battle music plays while it lives.
+When the Beacon of Stillness takes, Gallowmere comes to the lip as Corvin promised: he and three of his people (or two, and Brynja the skald, once she has made the Lay of the Ninth) stand behind the bowl with lamps and rifles and shoot down whatever runs at the flame. Soon after, the ground breaks past the bowl, and the thing that swallowed the ninth beacon comes up out of the Mouth: **the Voice Below**, a great black worm with the lamps of the ninth beacon's keepers still lit and circling it. The battle music plays while it lives.
 
-- **The smother.** It stops and pours itself over the bowl in a dark stream (seven seconds at first, five at the end). Strike it hard while it pours and it breaks off and reels, open to harm for a few seconds. If a smother lands, the flame is driven back by 25 seconds. If **three** land, the flame goes out and what was poured goes back.
+- **The smother.** It stops and pours itself over the bowl in a dark stream (seven seconds at first, five at the end). Strike it hard while it pours and it breaks off and reels, open to harm for a few seconds. If a smother lands, the flame is driven back by 25 seconds. If **three** land, the flame goes out and what was poured goes back. With Brynja the skald on the lip (the Lay of the Ninth, see [Tales](Tales)), it takes **four**: at each of the first three she calls out one of the keepers' names, and the Voice flinches from its own lamp.
 - **Wroth** (under half its health): it calls the fouled up out of the Mouth after it, Tar-Drowned and Kelp Drowners, three at a time, and sweeps a line of fire.
 - **Its last** (under a quarter): everything it has left. The smother comes sooner and shorter, and the ground breaks round it in rings.
 
@@ -182,16 +188,22 @@ Each sitting in the waste writes a short log on your own computer, in the game's
 Every town knows how safe its roads are, from 0 to 100: **Dangerous**, **Uneasy**, **Safe** or **Peaceful**. You see it when you talk to its people.
 
 - Within about 500 m of a town, each foe you slay makes its roads a little safer (more for big foes and champions). Putting down a band met on the road adds 5, and breaking a raid camp nearby adds 15.
-- Each day the roads slip back by 3, and by 8 more for every raid camp standing near. A town within about 700 m of a lit beacon slips back only 1 a day (raid camps still count): the fire keeps its roads, so a lit land asks for fewer pleas.
+- Each day the roads slip back by 3, and by 8 more for every raid camp standing near. A town within about 700 m of a lit beacon slips back only 1 a day, and never below Uneasy by days alone (a raid camp standing near can still take it there): the fire keeps its roads.
 - A band met on the road and left alone for eight minutes digs in as a raid camp, and the town's roads suffer for it.
 - The town's folk remember who kept their roads: every 10 points you earn there is one more step of standing, which brings better prices.
 - Near a town with safe roads, fewer of the things met on the road are fights. Near a dangerous one, more.
+
+### Pleas
+
+A town come to whose roads have gone Dangerous may send a **plea**: a banner, and a line in What Now, telling what has gone wrong on its roads (a carter not come home, the night lamps put out, a burial party set upon) and marking where the trouble is, a little way out of town. Go there and a band rises; put it down and the plea is answered. Raising the roads back to Uneasy any other way answers it too. An answered plea pays 12 coin, the town's own gift (salve, tea, salt, rounds and the like) and 2 standing.
+
+Pleas are not sent every dawn. Each land has at most one open at a time and sends no new one within a week (seven days) of its last, no plea comes within three days of the last one anywhere, and a town kept by a lit beacon sends none unless a raid camp stands near it.
 
 ### What the roads bring
 
 | Roads | What it means |
 |---|---|
-| **Dangerous** (under 25) | The gates are barred at night (the watch opens to you if your standing is 2 or more), traders ask a quarter more, and the town sends a plea. |
+| **Dangerous** (under 25) | The gates are barred at night (the watch opens to you if your standing is 2 or more), traders ask a quarter more, and the town may send a plea (see above). |
 | **Uneasy** (25 to 59) | As things are. |
 | **Safe** (60 to 89) | Traders sell more: tempered steel, clockwork, rare fittings, rockets, the elixir. Trade caravans run between safe towns; save one when it is set upon (or rob it, and both towns hear of it). |
 | **Peaceful** (90 and up) | The town's watch walks its roads and shoots what comes near. |
@@ -228,8 +240,8 @@ After the turn, the Mouth fouls the dark bowls. Each wants a key from beyond the
 
 - **Sixth fire:** Deep Oil, made from lamp oil and the Bell-Wound's ichor.
 - **Seventh fire:** the Fleet Log, which the drowned captain of the Lamp-Mother keeps on the strand of Quietglass. Beat him, and it is in his chest.
-- **Eighth fire:** the heart of a great one of the Far Shores: the Glacier Mother, the Dry River or the Spine-King. The far isles' great ones (the Archivist, the Lantern-Breaker) will not do. A world kept before this changed, that had already brought one of those two down, keeps the key it won.
-- **Ninth fire:** three far coals, one from a shrine-bowl on each Far Shore. Each bowl's flame must be kept against its shore's forms and its warden before it gives a coal; Halvard, Marah and Mother Ileana tell of them (see [The Grey Sea](The-Grey-Sea)).
+- **Eighth fire:** the heart of a great one of the Far Shores: the Glacier Mother, the Dry River or the Spine-King. The far isles' great ones (the Archivist, the Lantern-Breaker) will not do. A world kept before this changed, that had already brought one of those two down, keeps the key it won. Before you choose, Sigrun sends you to look on all three Far Shores (the Frostmark, the Sunward Reach and the Pale Steppe), where a herald's white light walks each. A shore counts once you set foot on it, or once you sail in close under it and see its light from the deck. The step passes once all three are seen, once you hold a fitting heart (the shores you have not seen yet stay on the eighth fire's line as goals), or once the eighth burns anyway. Marah's and Mother Ileana's people have had her word, and meet you on the strand if you land.
+- **Ninth fire:** three far coals, one from a shrine-bowl on each Far Shore. Each bowl is kept its own way before it gives a coal: the Frost Bowl's flame held against its warden's breath, the Sun Bowl's coal carried by day ahead of a dust wall, the Horn Bowl's flame ridden down from a ghost herd on the cat. Halvard, Marah and Mother Ileana tell of them (see [The Grey Sea](The-Grey-Sea#the-shrine-bowls)).
 
 Corvin, Ione and Sigrun tell you which, and the Far Shores' people tell of their shrine-bowls. A key cleans its bowl for good, and goes back to you if the vigil fails.
 
@@ -246,6 +258,20 @@ The world goes on after an ending.
 - **Great ones walk abroad.** Some dawns a great one leaves its lair and roams its own land. A banner says where.
 - **Feast days.** Every fifth day one town keeps a feast: food and salt for those who come, and trade at four fifths of the price.
 - **Completion.** Each quarter of the bestiary and of the map you have known pays a reward, up to the whole of both.
+- **Three more tales.** The page opens three tales, however it was settled: **Lena's Ferry** (water has come back into Gallowmere's dry lake; bring Lena timber and tar for a ferry, and keep the old jetty through its first night on the water), **The Lamp on the Point** (Maud asks lamp oil for Ketil, who has gone home to Hrafnsey to light his great-grandfather's lamp; keep the point by Keeper's Croft through the night; once you have taken Ketil across) and **The Round by Firelight** (Hob asks you to stand once more at four stations of the Round with the fires lit, and tell him how they looked; once his own three are told).
+- **The rebuilding.** From the day after the page the towns you know build again, one town every second dawn: a new house by the gate, raised in three stages (its frame, its walls, its roof and lamp). Each stage asks for something (20 deadwood, 16 stone, 6 cloth); bring it to anyone in the town for 3 Order Coin and standing, and a fine fitting for the roof. The house goes up anyway, but What Now and the journal show what it wants, and its sign says who helped.
+- **The Night of the Fires.** Every sixth day after the page (never on a festival's day) the towns go up to the lit beacons with lanterns. Keep a lit beacon with them that night for a gift (2 Order Coin and a beacon oil), and its nearest town thinks better of you. You hear of it the day before.
+- **The keeping's notices.** Each town puts up three more wanted notices once its first four are paid: seen further out (500 to 1,300 paces), on ground of danger 3 or worse, tougher (half as much health again) and better guarded (two more), and paid better (12 Order Coin more, and always a fitting).
+
+### The keepsake shelf
+
+Every named find can be laid on a **keepsake shelf**, which you can build from the third fire, or from the shelf in a trophy hall's own screen. Every shelf shows every find laid, the sets one to a board. A find laid can be taken down again into your pack (a find of the Round keeps off its land's hardship only while carried).
+
+A whole set laid out pays once, to everyone in the fellowship: the Round's six; each far land's rare and delve finds (the Frostmark's five, the Sunward Reach's five, the Pale Steppe's five, Quietglass's three, the Thousand Domes' three), with a storied fitting and the land's own stuff; and the Bell-Wound's three. Every set laid out gives each of the fellowship a step of renown.
+
+The Drowned Fleet's six keepsakes are not laid on a shelf. Once the Still Star has burned through its first night, lay them at its foot. With all six there, the grey ships come in: by night all six ride at anchor off the strand by Lens Camp.
+
+**Brynja's verse.** Show Brynja a delve find (wherever she is) and she puts it in her verse: a line of her own for each, a fine fitting and 2 Order Coin. You keep the find. Every find of one land told: a storied fitting.
 
 ## The Second Vow
 

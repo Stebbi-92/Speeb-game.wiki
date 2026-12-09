@@ -114,6 +114,8 @@ Everything that can be carried in the Ashen Waste. Worth is in salt, the coin of
 
 ## Trinkets
 
+A trader's **Sell all trinkets** sells only plain trinkets, those that stack. It never sells Order Coin (rockets, miniguns and trade want it), a one-of-a-kind keepsake or named find, or a trinket a task at hand asks for. Sell those one at a time if you mean to.
+
 | Item | Stack | Worth | Notes |
 |---|---|---|---|
 | **Order Coin** | 50 | 8 | Struck by the Order of the Silent Clerics. Worth salt at the Crossing. |
@@ -177,6 +179,10 @@ The six **finds of the Round** are worth 160 each, one at each station of the Ro
 | **Hob's String of Beads** | 1 | 0 | Six beads on a cord, one from each station of the Round. They are to hang at the last station. |
 | **The Captain's Ring** | 1 | 40 | A heavy ring with the Lamp Fleet's wick cut in it, from the captain of the Lamp-Mother. |
 | **The Skald's Harp** | 1 | 40 | A small harp of black wood, its strings gone. The verses were cut into the frame. |
+| **The Order's Lens Blank** | 1 | 40 | A round of raw lens glass as wide as a cartwheel, poured by the Order for the Still Star and never ground. For Teodor at Lens Camp. |
+| **Ebbe's Name-Plate** | 1 | 30 | A keeper's brass plate, cold to the touch: EBBE HARROW, BELL-KEEPER OF THE NINTH. For Brynja the skald at Hearthholm, who keeps names. |
+| **Mother Saltire's Name-Plate** | 1 | 30 | A keeper's brass plate, oily still: SALTIRE, OIL-KEEPER OF THE NINTH. For Brynja the skald at Hearthholm, who keeps names. |
+| **Ottilie's Name-Plate** | 1 | 30 | A keeper's brass plate, sooted by a lamp: OTTILIE, LAMPLIGHTER OF THE NINTH. For Brynja the skald at Hearthholm, who keeps names. |
 
 
 ## Smoke
