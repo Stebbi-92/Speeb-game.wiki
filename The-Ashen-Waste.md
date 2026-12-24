@@ -161,9 +161,9 @@ Hand the books to her one at a time; in a fellowship anyone may carry one in. A 
 
 ### Vigils
 
-Once the oil takes, the flame must be kept until it holds (a minute and a half; the ninth longer). Stay within about 50 paces of the bowl, or it burns down fast and goes out. The night comes for it in waves, each from one side, far off, running in.
+Once the oil takes, the flame must be kept until it holds (a minute and a half; the ninth longer). Stay within about 50 paces of the bowl, or it burns down fast and goes out. The night comes for it in waves, each from one side, far off, running in. A wave is a few forms, one more for every four nights gone (up to four more), and no more than eight of them are up at once for one keeper (six at the first beacon, nine at the ninth; more in company). While you keep a vigil, the night's own walkers leave you to it. Stand within about 10 paces of the bowl and you mend faster than in the open, though slower than by a fire.
 
-Each beacon's waves come from the land it stands in, at that land's danger. The first beacon only sends the gentle forms of the first hour. On the Salt Flats come Salt-Bones and Salt Riflemen, in the dunes the Gaunt and Dune Lurkers, in the Dead Forest the Hollowed, Ash Weavers and Bone Haulers, in the Tar Marsh the Tar-Drowned and Bog Crawlers. In harder country a heavy form (a Colossus, a Tar Giant, an Iron Idol) may lead a wave, and in the worst ground an Ash Lion now and then comes behind one. A bowl the Mouth has fouled (the sixth to eighth fires, and the ninth) also sends a wave of the drowned up out of the dark every third wave: Tar-Drowned and Kelp Drowners, with grey Nykur among them in the worst ground.
+Each beacon's waves come from the land it stands in, at that land's danger. The first beacon only sends the gentle forms of the first hour. On the Salt Flats come Salt-Bones and Salt Riflemen, in the dunes the Gaunt and Dune Lurkers, in the Dead Forest the Hollowed, Ash Weavers and Bone Haulers, in the Tar Marsh the Tar-Drowned and Bog Crawlers. In harder country a heavy form (a Colossus, a Tar Giant, an Iron Idol) may lead a wave, and in the worst ground an Ash Lion may come behind one (twice a vigil at most). A bowl the Mouth has fouled (the sixth to eighth fires, and the ninth) also sends a wave of the drowned up out of the dark every third wave: Tar-Drowned and Kelp Drowners, with grey Nykur among them in the worst ground.
 
 ### The ninth vigil
 
@@ -240,7 +240,7 @@ Pleas are not sent every dawn. Each land has at most one open at a time and send
 
 ## Every fire opens something
 
-Each beacon lit opens a new thing to do. These go by the most fires that ever burned in the world, so a fire that gutters out does not take them back.
+Each beacon lit opens a new thing to do. These go by the most fires that ever burned in the world, so a fire that gutters out does not take them back. Riding, planters (and with them coops) and waystones each come with a tale that walks you through them, offered as the fire is lit; so do the snug camp and settlers (see [[Tales That Teach|Tales-That-Teach]]).
 
 | Fire | Opens |
 |---|---|

@@ -47,7 +47,8 @@ Ammunition is made at a workbench (see [[Making]]). Each gun throws spent cases 
 - **Sway.** Down the sights your aim sways a little. Heavy guns sway more, pistols less. A foregrip and practice steady it.
 - **Bullet drop.** Past about 25 metres a round falls. Shot and pistol rounds fall most, rifle rounds least. Rockets fall too.
 - **Hold your breath.** Behind a scope, hold Sprint (Shift) to steady it for a few seconds.
-- **Practice.** Each gun and the blade get better the more you hit with them, through ten ranks. A hit counts 1 and a kill 5; misses teach nothing, and practice never fades. With a gun you do not know, the kick is harder, loading is slower, a held burst climbs more, the first shot after a pause may flinch, and single-shot guns cannot be fired as fast. You start out knowing the shotgun and the pistol a little.
+- **Practice.** Each gun and the blade get better the more you hit with them, through ten ranks. A hit counts 1 and a kill 5; misses teach nothing, and practice never fades. With a gun you do not know, the kick is harder, loading is slower, a held burst climbs more, the first shot after a pause may flinch, and single-shot guns cannot be fired as fast. You start out knowing the shotgun and the pistol a little. Mastery is slow: a gun's first technique comes in an hour or two of use, the second after about ten hours, and Legend after about thirty.
+- **The hand, kind by kind.** Apart from each gun, your hand grows with each kind of gun: pistols, shotguns, rifles, automatics, heavy guns, and rockets and flame. A new hand's shots wander wide; hits with any gun of a kind steady every gun of that kind, and a quarter of all other shooting carries over. The Gun-work skills (press **K**) add one skill for each kind.
 
 ### Techniques
 
@@ -181,7 +182,7 @@ Nine places to wear things: head, eyes, ears, face, neck, body, cloak, hands and
 | **Ember Cloak** | Cloak | 5 Salt Crystal, 4 Tar, 4 Hide | Wear it on the Basalt Heights. The heat of the stone no longer burns. |
 | **Travelling Cloak** | Cloak | 6 Cloth, 2 Hide | Heavy wool against wind and ash. You hunger a little more slowly. |
 | **Fur Coat** | Body | 8 Hide, 3 Cloth, 2 Bone | Hides sewn fur-side in. Warm enough for the salt frost on its own. (needs a lost book) |
-| **Fur Hood** | Head | 3 Hide, 1 Cloth | Lined with fur. Warm. (needs a lost book) |
+| **Fur Hood** | Head | 3 Hide, 1 Cloth | Lined with fur. Warmer than a pilgrim's hood. (needs a lost book) |
 | **Hide Gloves** | Hands | 3 Hide, 1 Cloth | Tough hands. You gather a little more. |
 | **Tar Boots** | Feet | 4 Heartwood, 2 Red Iron, 3 Hide | Wear them in the Tar Marsh. The tar no longer holds your feet. |
 | **Foot Wraps** | Feet | 2 Cloth | Better than bare feet on hot ash. |
