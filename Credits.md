@@ -18,7 +18,7 @@ Everything else the game uses is free to use (CC0, or CC-BY with credit below), 
 | [Jet airplane take off with strong ground whoosh](https://opengameart.org/content/jet-airplane-take-off-with-strong-ground-whoosh) | via OpenGameArt | see page | The airstrike's jets passing |
 | [Gun reload sounds](https://opengameart.org/content/gun-reload-sounds) | via OpenGameArt | see page | Magazines out and in, the shotgun's rack |
 | [Shotgun Reload Sound effects](https://opengameart.org/content/shotgun-reload-sound-effects) | via OpenGameArt | see page | The shotgun's rack |
-| [Fantasy Ambient Sound Effects Pack](https://kmontesdev.itch.io/fantasy-ambient-sound-effects-pack-cc0) | kmontesdev | CC0 | Blade swings and hits, parries, impacts, bodies falling, great-one roars, creature voices (bites, roars, growls, shrieks, burrowing), whooshes, the shotgun's pump, footsteps, town, night and cave sounds, the sea, rain and storms (`tools/cut_sounds.py`, `tools/cut_sounds2.py`) |
+| [Fantasy Ambient Sound Effects Pack](https://kmontesdev.itch.io/fantasy-ambient-sound-effects-pack-cc0) | kmontesdev | CC0 | Blade swings and hits, parries, impacts, bodies falling, great-one roars, creature voices (bites, burrowing; and the screams and horses that the forms' growls, roars, groans, shrieks, screams and hurt cries are made from: `tools/make_mob_voices.py`), whooshes, the shotgun's pump, footsteps, town, night and cave sounds, the sea, rain and storms (`tools/cut_sounds.py`, `tools/cut_sounds2.py`) |
 | [RPG Audio](https://kenney.nl/assets/rpg-audio) | Kenney | CC0 | Foley, turning pages, cloth, footsteps, the shotgun's shells, the latch and click in the pump's rack |
 | [Impact Sounds](https://kenney.nl/assets/impact-sounds) | Kenney | CC0 | Footsteps in grass and on the salt crust, thuds and blows, shells landing, the pump's rack and the shotguns' ring |
 | [Interface Sounds](https://kenney.nl/assets/interface-sounds) | Kenney | CC0 | Menu clicks and knocks, the controller tick, the "no" sound |
@@ -87,21 +87,12 @@ These are used under [Creative Commons Attribution 4.0](http://creativecommons.o
 | ["Drugdör The Golem Animated"](https://skfb.ly/6RvzE) | Phons | The Basalt Idol (`assets/models/foes/golem`) |
 | ["Criatura"](https://skfb.ly/6XvPB) | Mardukblake | The Long Watcher (`assets/models/foes/criatura`) |
 | ["Black widow (Animated, downloadable)"](https://skfb.ly/pwQCG) | Andrey | The Tar Mother (`assets/models/foes/widow`) |
-| ["ANIMATION ZOMBIE"](https://skfb.ly/pNsAw) | MUD | The Hollowed, the Drowned, the Hollow Colossus, the Mire-Grabber and the Drowned Captain (`assets/models/foes/folk`) |
-| ["Black Knight Walking"](https://skfb.ly/oXUQo) | HreshkoIvan | The Gravewarden and the Ashen Knight (and, pale, Ebbe the Bell-Keeper and Ottilie the Lamp-Keeper) |
-| ["Lich"](https://skfb.ly/6XNDv) | guigodead | The Pale Deacon (and Mother Saltire the Oil-Keeper) |
-| ["Cloth Ghost"](https://skfb.ly/oqHPz) | ANDRE | The Lost Vigil, the Ember Wisp and the Bog-Light |
-| ["Skelet_warrior"](https://skfb.ly/oxZI6) | EvgeshQa | The Salt-Bones |
-| ["Low Poly Soldier -Free"](https://skfb.ly/6ZKu7) | manoeldarochadeoliveira | The Unlit |
 | ["Rabbit Rigged"](https://skfb.ly/6V6FS) | FourthGreen | The Ash Hare, the Sand Hare and the Pale Hare (`assets/models/beasts`) |
 | ["Goat"](https://sketchfab.com/3d-models/goat-5d7431517b634f4e9e8c0f3729cd9c59) | GerardoA400 | The Dune Goat, the Musk Goat, the Red Ibex, the Saiga and the Shelter Goat |
 | ["Wild Boar - Male"](https://skfb.ly/p9UvE) | Dakta.Grower.Nzl | The Ash Tusker (its coat is drawn in the game) |
 | ["Wooden Raft - Low Poly"](https://skfb.ly/oE6YK) | Le Moustick | The raft (`assets/models/boats`) |
-| ["Bat animated character"](https://skfb.ly/6WS9E) | GoldGryphon | The wings of the drifting lesser forms (`assets/models/foes/bat`) |
 | ["Cursed Undead Soldier Rig"](https://sketchfab.com/3d-models/cursed-undead-soldier-rig-b2e39de76b834d978adee5716aec814d) | DM-913 | The Draugr (`assets/models/foes/draugr`) |
-| ["Dune Dweller Rig"](https://skfb.ly/o7NDJ) | DM-913 | The Tunnel Unlit (`assets/models/foes/dweller`) |
-| ["Man In Coat - Human Rigged Model"](https://skfb.ly/oAJQt) | Saitam | The man in the coat (`assets/models/foes/stranger`) |
-| ["Nerd Survivor"](https://sketchfab.com/3d-models/nerd-survivor-8820dc9256a84aed8598eef5b67afad9) | HighPolyDensity | Walks, runs and stances for the Draugr, the Harrow, the Gaunt, the Unseen, the Tunnel Unlit and the man in the coat (its animations only, baked onto their bones: `draugr_moves.res`, `harrow_moves.res`, `dweller_moves.res`, `stranger_moves.res`, `soldier_moves.res`, `gaunt_moves.res`, `unseen_moves.res`); the Unlit's and the Tunnel Unlit's rifle aim |
+| ["Nerd Survivor"](https://sketchfab.com/3d-models/nerd-survivor-8820dc9256a84aed8598eef5b67afad9) | HighPolyDensity | Walks, runs and stances for the Draugr, the Harrow, the Gaunt and the Unseen (its animations only, baked onto their bones: `draugr_moves.res`, `harrow_moves.res`, `gaunt_moves.res`, `unseen_moves.res`) |
 | ["European Dragon"](https://sketchfab.com/3d-models/european-dragon-82f393a2e6c048ad80c171ce3b3a7b87) | Nonexistent 101 | Kulshedra, the she-dragon (`assets/models/foes/kulshedra`) |
 | ["Horse"](https://sketchfab.com/3d-models/horse-a6f860e43e364619bccb174a1ac7d0c9) | henrysteve973 | The Nykur, unsaddled and grey (`assets/models/foes/nykur`); the Wild Horse of the Pale Steppe, unsaddled and dun |
 | ["Emerald Leviathan - Stylized Animated Model"](https://sketchfab.com/3d-models/emerald-leviathan-stylized-animated-model-1edc6281744846eca9924ce3dd2d19b5) | Meleagors | The Grey Wyrm, Weed Eel, Lamp-Eater, Bell-Wound and Old Mossback, coloured to each (`assets/models/foes/leviathan`) |
